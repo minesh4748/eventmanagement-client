@@ -2,29 +2,7 @@ import React, { useMemo, useState } from "react";
 import "../css/userdashboard.css";
 import { useNavigate } from "react-router-dom";
 
-function UserDashBoard() {
-  const navigate = useNavigate();
-  const [activeTab, setActiveTab] = useState("events");
-  // Search
-  const [eventSearch, setEventSearch] = useState("");
-  const [paymentSearch, setPaymentSearch] = useState("");
-
-  // Filters
-  const [eventStatus, setEventStatus] = useState("All");
-  const [paymentStatus, setPaymentStatus] = useState("All");
-
-  // Pagination
-  const [eventPage, setEventPage] = useState(1);
-  const [paymentPage, setPaymentPage] = useState(1);
-
-  const eventsPerPage = 5;
-  const paymentsPerPage = 5;
-
-  // =====================================================
-  // EVENTS DATA
-  // =====================================================
-
-  const events = [
+const events = [
     {
       id: "EVT1001",
       name: "Rahul & Priya Wedding",
@@ -108,11 +86,7 @@ function UserDashBoard() {
     },
   ];
 
-  // =====================================================
-  // PAYMENTS DATA
-  // =====================================================
-
-  const payments = [
+const payments = [
     {
       id: "PAY1001",
       event: "Rahul & Priya Wedding",
@@ -195,6 +169,34 @@ function UserDashBoard() {
     },
   ];
 
+function UserDashBoard() {
+  const navigate = useNavigate();
+  const [activeTab, setActiveTab] = useState("events");
+  // Search
+  const [eventSearch, setEventSearch] = useState("");
+  const [paymentSearch, setPaymentSearch] = useState("");
+
+  // Filters
+  const [eventStatus, setEventStatus] = useState("All");
+  const [paymentStatus, setPaymentStatus] = useState("All");
+
+  // Pagination
+  const [eventPage, setEventPage] = useState(1);
+  const [paymentPage, setPaymentPage] = useState(1);
+
+  const eventsPerPage = 5;
+  const paymentsPerPage = 5;
+
+  // =====================================================
+  // EVENTS DATA
+  // =====================================================
+
+
+  // =====================================================
+  // PAYMENTS DATA
+  // =====================================================
+
+
   // =====================================================
   // EVENT SEARCH + FILTER
   // =====================================================
@@ -216,7 +218,7 @@ function UserDashBoard() {
 
       return matchesSearch && matchesStatus;
     });
-  }, [eventSearch, eventStatus]);
+  }, [eventSearch, eventStatus, events]);
 
   // =====================================================
   // PAYMENT SEARCH + FILTER
@@ -239,7 +241,7 @@ function UserDashBoard() {
 
       return matchesSearch && matchesStatus;
     });
-  }, [paymentSearch, paymentStatus]);
+  }, [paymentSearch, paymentStatus, payments]);
 
   // =====================================================
   // EVENT PAGINATION
