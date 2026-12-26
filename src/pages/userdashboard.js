@@ -1,12 +1,10 @@
 import React, { useMemo, useState } from "react";
 import "../css/userdashboard.css";
-import CreateEvent from "./createEvent";
 import { useNavigate } from "react-router-dom";
 
 function UserDashBoard() {
   const navigate = useNavigate();
   const [activeTab, setActiveTab] = useState("events");
-  const [showCreateEvent, setShowCreateEvent] = useState(false);
   // Search
   const [eventSearch, setEventSearch] = useState("");
   const [paymentSearch, setPaymentSearch] = useState("");
