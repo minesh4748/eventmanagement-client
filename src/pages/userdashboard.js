@@ -218,7 +218,7 @@ function UserDashBoard() {
 
       return matchesSearch && matchesStatus;
     });
-  }, [eventSearch, eventStatus, events]);
+  }, [eventSearch, eventStatus]);
 
   // =====================================================
   // PAYMENT SEARCH + FILTER
@@ -241,7 +241,7 @@ function UserDashBoard() {
 
       return matchesSearch && matchesStatus;
     });
-  }, [paymentSearch, paymentStatus, payments]);
+  }, [paymentSearch, paymentStatus]);
 
   // =====================================================
   // EVENT PAGINATION
