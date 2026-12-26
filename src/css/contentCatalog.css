@@ -1,0 +1,1137 @@
+
+/* =========================================================
+   EVENTPRO - CONTENT & CATALOG
+   Event Categories
+   Event Types
+   Image Library
+========================================================= */
+
+
+/* =========================================================
+   PAGE CONTAINER
+========================================================= */
+
+.content-page {
+  width: 100%;
+  padding: 28px 32px 40px;
+  box-sizing: border-box;
+  background: #f6f8fc;
+  min-height: calc(100vh - 80px);
+}
+
+
+/* =========================================================
+   BOOKINGS
+========================================================= */
+
+.booking-id {
+  color: #475569;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+
+/* CUSTOMER */
+
+.customer-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.customer-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef2f7;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.customer-name span {
+  font-size: 12px;
+  color: #374151;
+}
+
+
+/* EVENT */
+
+.category-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: #f1f4f8;
+  color: #4b5563;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+
+/* DATE */
+
+.booking-date {
+  font-size: 12px;
+  color: #4b5563;
+  white-space: nowrap;
+}
+
+
+/* PRICE */
+
+.booking-price {
+  color: #263044;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   PAYMENT BADGES
+========================================================= */
+
+.payment-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.payment-badge.paid {
+  background: #e9f8ef;
+  color: #23804a;
+}
+
+.payment-badge.partial {
+  background: #fff5df;
+  color: #a66b00;
+}
+
+.payment-badge.pending {
+  background: #fff5df;
+  color: #a66b00;
+}
+
+.payment-badge.refunded {
+  background: #f1f3f6;
+  color: #687285;
+}
+
+
+/* =========================================================
+   BOOKING STATUS SELECT
+========================================================= */
+
+.booking-status-select {
+  border: 1px solid #dfe3e8;
+  border-radius: 6px;
+  padding: 5px 24px 5px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+.booking-status-select.pending {
+  background: #fff7e6;
+  color: #a66b00;
+}
+
+.booking-status-select.confirmed {
+  background: #e9f8ef;
+  color: #23804a;
+}
+
+.booking-status-select.completed {
+  background: #edf4ff;
+  color: #3565c7;
+}
+
+.booking-status-select.cancelled {
+  background: #fff0f0;
+  color: #c03939;
+}
+
+
+/* VIEW BUTTON */
+
+.view-btn {
+  color: #64748b;
+}
+
+.view-btn:hover {
+  background: #f1f5f9;
+  border-color: #d5dae2;
+}
+
+
+/* =========================================================
+   VENUES
+========================================================= */
+
+.venue-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #4b5563;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.location-icon {
+  font-size: 16px;
+  color: #64748b;
+}
+
+.capacity-value {
+  color: #4b5563;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.venue-price {
+  font-size: 13px;
+  color: #263044;
+  white-space: nowrap;
+}
+
+
+/* VENUE TYPE */
+
+.category-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: #f1f4f8;
+  color: #4b5563;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+
+/* VIEW BUTTON */
+
+.view-btn {
+  color: #64748b;
+}
+
+.view-btn:hover {
+  background: #f1f5f9;
+  border-color: #d5dae2;
+}
+
+/* =========================================================
+   SERVICES
+========================================================= */
+
+.provider-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.provider-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef2f7;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.service-price {
+  font-size: 13px;
+  color: #263044;
+  white-space: nowrap;
+}
+
+.provider-name span {
+  font-size: 12px;
+  color: #4b5563;
+}
+
+
+/* SERVICE CATEGORY */
+
+.category-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: #f1f4f8;
+  color: #4b5563;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+
+/* VIEW BUTTON */
+
+.view-btn {
+  color: #64748b;
+}
+
+.view-btn:hover {
+  background: #f1f5f9;
+  border-color: #d5dae2;
+}
+
+
+/* =========================================================
+   PACKAGES
+========================================================= */
+
+.package-type-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.package-type-badge.standard {
+  background: #eef4ff;
+  color: #3565c7;
+}
+
+.package-type-badge.customized {
+  background: #f5efff;
+  color: #7c3aed;
+}
+
+
+/* PACKAGE PRICE */
+
+.package-price {
+  color: #263044;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+
+/* INCLUDED SERVICES / ITEMS */
+
+.package-included {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.package-included span {
+  color: #687285;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.package-included span:first-child {
+  color: #3f4859;
+  font-weight: 600;
+}
+
+
+/* VIEW BUTTON */
+
+.view-btn {
+  color: #64748b;
+}
+
+.view-btn:hover {
+  background: #f1f5f9;
+  border-color: #d5dae2;
+}
+
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.content-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 26px;
+}
+
+.content-page-header h1 {
+  margin: 0 0 7px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #172033;
+  letter-spacing: -0.4px;
+}
+
+.content-page-header p {
+  margin: 0;
+  font-size: 14px;
+  color: #7b8497;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+========================================================= */
+
+.primary-action-btn {
+  border: none;
+  outline: none;
+  background: #2563eb;
+  color: #ffffff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.2s ease;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.18);
+}
+
+.primary-action-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.primary-action-btn:active {
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   STAT CARDS
+========================================================= */
+
+.content-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.content-stat-card {
+  background: #ffffff;
+  border: 1px solid #e8ebf2;
+  border-radius: 12px;
+  padding: 20px;
+  min-height: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  transition: 0.2s ease;
+}
+
+.content-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 20px rgba(30, 41, 59, 0.06);
+}
+
+.content-stat-card span {
+  color: #7b8497;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.content-stat-card strong {
+  color: #172033;
+  font-size: 25px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+
+/* =========================================================
+   MAIN CONTENT CARD
+========================================================= */
+
+.content-card {
+  background: #ffffff;
+  border: 1px solid #e8ebf2;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.025);
+}
+
+
+/* =========================================================
+   TOOLBAR
+========================================================= */
+
+.content-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 20px;
+  border-bottom: 1px solid #edf0f5;
+  background: #ffffff;
+}
+
+.search-box {
+  width: 320px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 13px;
+  border: 1px solid #dfe4ec;
+  border-radius: 8px;
+  background: #ffffff;
+  box-sizing: border-box;
+  transition: 0.2s ease;
+}
+
+.search-box:focus-within {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.search-box span {
+  font-size: 22px;
+  color: #8992a4;
+  line-height: 1;
+}
+
+.search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 13px;
+  color: #172033;
+}
+
+.search-box input::placeholder {
+  color: #9aa2b1;
+}
+
+.content-toolbar select {
+  height: 42px;
+  min-width: 150px;
+  padding: 0 12px;
+  border: 1px solid #dfe4ec;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #4b5567;
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+}
+
+.content-toolbar select:focus {
+  border-color: #2563eb;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.content-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.content-table thead {
+  background: #f8f9fc;
+}
+
+.content-table th {
+  padding: 14px 20px;
+  text-align: left;
+  color: #737c8f;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #e9edf3;
+  white-space: nowrap;
+}
+
+.content-table td {
+  padding: 16px 20px;
+  color: #596274;
+  font-size: 13px;
+  border-bottom: 1px solid #edf0f5;
+  vertical-align: middle;
+}
+
+.content-table tbody tr {
+  transition: 0.15s ease;
+}
+
+.content-table tbody tr:hover {
+  background: #fafbfe;
+}
+
+.content-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   ITEM NAME
+========================================================= */
+
+.item-name {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 180px;
+}
+
+.item-name strong {
+  color: #263044;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.item-icon {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 9px;
+  background: #eef4ff;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   COUNT BADGE
+========================================================= */
+
+.count-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  height: 27px;
+  padding: 0 9px;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   CATEGORY BADGE
+========================================================= */
+
+.category-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: #f0f5ff;
+  color: #3565c7;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   STATUS BADGE
+========================================================= */
+
+.status-badge {
+  border: none;
+  outline: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.status-badge.active {
+  background: #eaf8f0;
+  color: #16834b;
+}
+
+.status-badge.inactive {
+  background: #f1f2f4;
+  color: #737b89;
+}
+
+.status-badge:hover {
+  opacity: 0.8;
+}
+
+
+/* =========================================================
+   TABLE ACTIONS
+========================================================= */
+
+.table-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.table-actions button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #e4e7ed;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+  background: #ffffff;
+  transition: 0.2s ease;
+}
+
+.edit-btn {
+  color: #2563eb;
+}
+
+.edit-btn:hover {
+  background: #eff5ff;
+  border-color: #cddcff;
+}
+
+.delete-btn {
+  color: #ef4444;
+}
+
+.delete-btn:hover {
+  background: #fff1f1;
+  border-color: #ffd0d0;
+}
+
+
+/* =========================================================
+   EMPTY TABLE STATE
+========================================================= */
+
+.empty-state {
+  text-align: center !important;
+  padding: 55px 20px !important;
+  color: #929aaa !important;
+}
+
+
+/* =========================================================
+   PAGINATION
+========================================================= */
+
+.pagination {
+  min-height: 65px;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border-top: 1px solid #edf0f5;
+  box-sizing: border-box;
+}
+
+.pagination > span {
+  color: #858d9e;
+  font-size: 12px;
+}
+
+.pagination-buttons {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.pagination-buttons button {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 8px;
+  border: 1px solid #e0e4eb;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #5e6879;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.pagination-buttons button:hover:not(:disabled) {
+  border-color: #2563eb;
+  color: #2563eb;
+  background: #f4f7ff;
+}
+
+.pagination-buttons button.active {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.pagination-buttons button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+
+/* =========================================================
+   IMAGE LIBRARY
+========================================================= */
+
+.image-library-grid {
+  padding: 22px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+
+/* =========================================================
+   IMAGE CARD
+========================================================= */
+
+.image-library-card {
+  border: 1px solid #e5e9f0;
+  border-radius: 11px;
+  overflow: hidden;
+  background: #ffffff;
+  transition: 0.25s ease;
+}
+
+.image-library-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+  border-color: #d8deea;
+}
+
+
+/* =========================================================
+   IMAGE WRAPPER
+========================================================= */
+
+.library-image-wrapper {
+  width: 100%;
+  height: 190px;
+  position: relative;
+  overflow: hidden;
+  background: #f1f3f7;
+}
+
+.library-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.image-library-card:hover
+.library-image-wrapper img {
+  transform: scale(1.04);
+}
+
+
+/* =========================================================
+   IMAGE OVERLAY
+========================================================= */
+
+.image-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.48);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.2s ease;
+}
+
+.image-library-card:hover .image-overlay {
+  opacity: 1;
+}
+
+.image-overlay button {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #263044;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.image-overlay button:hover {
+  background: #f1f5f9;
+}
+
+
+/* =========================================================
+   IMAGE DETAILS
+========================================================= */
+
+.image-card-details {
+  padding: 14px;
+}
+
+.image-card-title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.image-card-title > div {
+  min-width: 0;
+}
+
+.image-card-title strong {
+  display: block;
+  color: #263044;
+  font-size: 13px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.image-card-title span {
+  display: block;
+  margin-top: 4px;
+  color: #8a92a1;
+  font-size: 11px;
+}
+
+.image-card-title .status-badge {
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   IMAGE CARD FOOTER
+========================================================= */
+
+.image-card-footer {
+  margin-top: 13px;
+  padding-top: 12px;
+  border-top: 1px solid #edf0f4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.image-card-footer .table-actions {
+  gap: 5px;
+}
+
+.image-card-footer .table-actions button {
+  width: 29px;
+  height: 29px;
+}
+
+
+/* =========================================================
+   IMAGE EMPTY STATE
+========================================================= */
+
+.image-empty-state {
+  grid-column: 1 / -1;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.image-empty-state > div {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.image-empty-state h3 {
+  margin: 0 0 6px;
+  color: #374151;
+  font-size: 15px;
+}
+
+.image-empty-state p {
+  margin: 0;
+  color: #8b93a3;
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   RESPONSIVE - LARGE TABLETS
+========================================================= */
+
+@media (max-width: 1200px) {
+
+  .content-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .image-library-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .content-page {
+    padding: 22px 20px 35px;
+  }
+
+  .content-page-header {
+    align-items: flex-start;
+  }
+
+  .content-page-header h1 {
+    font-size: 24px;
+  }
+
+  .image-library-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .search-box {
+    width: 260px;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .content-page {
+    padding: 18px 14px 30px;
+  }
+
+  .content-page-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .content-page-header h1 {
+    font-size: 22px;
+  }
+
+  .primary-action-btn {
+    width: 100%;
+  }
+
+  .content-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .content-stat-card {
+    padding: 15px;
+  }
+
+  .content-stat-card strong {
+    font-size: 21px;
+  }
+
+  .content-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .content-toolbar select {
+    width: 100%;
+  }
+
+  .pagination {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pagination-buttons {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .image-library-grid {
+    grid-template-columns: 1fr;
+    padding: 14px;
+  }
+
+}
+
+
+/* =========================================================
+   VERY SMALL DEVICES
+========================================================= */
+
+@media (max-width: 400px) {
+
+  .content-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .pagination-buttons button {
+    min-width: 29px;
+    height: 29px;
+  }
+
+}
